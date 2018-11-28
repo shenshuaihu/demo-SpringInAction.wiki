@@ -1,11 +1,11 @@
 Welcome to the demo-SpringInAction wiki!
 
-第1章 Spring之旅  
+## 第1章 Spring之旅  
 
-                Spring的bean容器
-                介绍Spring的核心模块
-                更为强大的Spring生态系统
-                Spring的新功能  
+###  Spring的bean容器
+###  介绍Spring的核心模块
+###  更为强大的Spring生态系统
+###  Spring的新功能  
 
 
 为了降低Java开发的复杂性， Spring采取了以下4种关键策略：
